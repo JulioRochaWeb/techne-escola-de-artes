@@ -1,0 +1,100 @@
+/* Versão neoplástica (De Stijl): creme, preto e as três primárias em blocos cheios.
+   Carrega depois de style.css e só vale com body.v-neo. */
+body.v-neo{--bg:#f4f1ea;--bg2:#e9e5dc;--txt:#111;--txt2:#3b3934;--mut:#6c6962;--dim:#a29e95;--ln:#111;--card:#fff;--k:#111;--lw:4px}
+.v-neo .curtain{background:var(--k)}
+
+/* topo sempre preto, para o logo branco ficar intacto */
+.v-neo .top,.v-neo .top.solid{background:var(--k);--txt:#f4f1ea;--bg:#111;color:#f4f1ea;backdrop-filter:none;border-bottom:var(--lw) solid var(--k)}
+.v-neo .top .pill:hover{background:var(--yel);color:#111}
+
+/* destaques: amarelo vira marca-texto, o resto vai para o vermelho */
+.v-neo .acc{color:var(--red);font-style:normal}
+.v-neo .hero .acc{color:#111;background:var(--yel);padding:0 .08em}
+.v-neo .tbd{color:#7a5d00;border-color:#b89400}
+.v-neo .drag{color:var(--red)}
+.v-neo .hero-c>.serif{color:var(--mut)}
+
+/* linhas pretas grossas entre as seções */
+.v-neo main>section,.v-neo .marquee{border-top:var(--lw) solid var(--k)}
+
+/* composição de Mondrian: caixa preta, células com borda preta */
+.v-neo .neo{-webkit-mask-image:none;mask-image:none;background:#f7f5ef;border:var(--lw) solid var(--k)}
+.v-neo .neo i{border:var(--lw) solid var(--k);box-shadow:none;background:#f7f5ef;overflow:hidden}
+.v-neo .neo i.r{background:var(--red)}
+.v-neo .neo i.y{background:var(--yel)}
+.v-neo .neo i.b{background:var(--blu)}
+.v-neo .neo i.k{background:var(--k)}
+.v-neo .neo i.ph{background:var(--k)}
+.v-neo .neo i.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+
+/* hero */
+.v-neo .hero{min-height:auto;display:block;padding:72px 0 64px}
+.v-neo .neo-hero{position:relative;inset:auto;z-index:0;height:56svh;border-width:0 0 var(--lw)}
+.v-neo .hero-c{padding:30px var(--pad) 0}
+.v-neo .hero-c .lead{color:var(--txt2)}
+
+/* faixas animadas entre capítulos */
+.v-neo .neo-band{position:relative;inset:auto;z-index:auto;height:clamp(110px,18vw,240px);border-width:var(--lw) 0 0}
+
+/* composição no canto das seções claras */
+.v-neo [data-neo]:not(.neo){position:relative;isolation:isolate}
+.v-neo [data-neo]:not(.neo)>.neo{inset:auto;top:0;right:0;width:min(42vw,520px);height:clamp(96px,20vw,300px);border-width:0 0 var(--lw) var(--lw);z-index:-1}
+
+/* faixa de palavras em amarelo */
+.v-neo .marquee{background:var(--yel);color:#111;border-bottom:var(--lw) solid var(--k)}
+.v-neo .marquee span:nth-child(3n+2)::after{background:var(--k)}
+
+/* tradicional / digital: painéis em vermelho e azul, separados por linha preta */
+.v-neo .worlds{--txt:#f4f1ea;--txt2:#eceae4;--bg:#111;background:var(--k);color:#f4f1ea}
+.v-neo .sticky{gap:var(--lw);background:var(--k)}
+.v-neo .pane-a{background:var(--red)}
+.v-neo .pane-b{background:var(--blu)}
+.v-neo .pane img{mix-blend-mode:multiply}
+.v-neo .pane::after{background:linear-gradient(0deg,rgba(17,17,17,.78),rgba(17,17,17,0) 55%)}
+.v-neo .piet{background:var(--k)}
+.v-neo .piet i:nth-child(2){background:#f7f5ef}
+
+/* jornada */
+.v-neo .jp{border-right:var(--lw) solid var(--k)}
+.v-neo .pics figure.sym{background:var(--k)}
+
+/* como começar: três blocos de cor */
+.v-neo .sline{display:none}
+.v-neo .s{padding:28px;border:var(--lw) solid var(--k);gap:10px}
+.v-neo .s+.s{border-top:0}
+.v-neo .s:has(.sq.r){background:var(--red);color:#fff}
+.v-neo .s:has(.sq.y){background:var(--yel);color:#111}
+.v-neo .s:has(.sq.b){background:var(--blu);color:#fff}
+.v-neo .s p{color:inherit;opacity:.86}
+.v-neo .s .sq{background:#111}
+.v-neo .s:has(.sq.y) .sq{background:var(--red)}
+.v-neo .s .tbd{color:inherit;border-color:currentColor}
+
+/* contato em azul */
+.v-neo .contact{background:var(--blu);box-shadow:0 0 0 100vmax var(--blu);clip-path:inset(0 -100vmax);
+  --txt:#fff;--txt2:#e8f0f7;--mut:#d3e3f0;--dim:#b7cde0;--ln:rgba(255,255,255,.55);color:#fff}
+.v-neo .contact .tbd{color:#fff;border-color:#fff}
+.v-neo .contact .cta{background:var(--yel);color:#111;box-shadow:0 14px 40px -12px rgba(0,0,0,.45)}
+.v-neo .contact .cta-i{background:rgba(0,0,0,.1)}
+.v-neo .contact-f input:focus,.v-neo .contact-f select:focus{border-bottom-color:var(--yel)}
+.v-neo .contact-t>.serif::before{background:var(--yel)}
+
+/* rodapé preto */
+.v-neo footer{background:var(--k);color:#f4f1ea;border-top:var(--lw) solid var(--k)}
+.v-neo footer .muted{color:#a8a59e}
+
+@media (min-width:860px){
+  body.v-neo{--lw:6px}
+  .v-neo .hero{display:grid;min-height:100svh;padding:84px 0 0;grid-template-columns:7fr 5fr;align-items:center}
+  .v-neo .hero-c{grid-column:1;grid-row:1;width:auto;padding:60px var(--pad) 80px}
+  .v-neo .neo-hero{grid-column:2;grid-row:1;height:100%;min-height:calc(100svh - 84px);border-width:0 0 0 var(--lw)}
+  .v-neo .hero-c .big{font-size:clamp(52px,5.4vw,100px)}
+  .v-neo .steps-g{gap:0}
+  .v-neo .s{padding:40px 36px}
+  .v-neo .s+.s{border-top:var(--lw) solid var(--k);border-left:0}
+}
+
+/* depoimentos: cartões com borda preta grossa */
+.v-neo .dep{border:var(--lw) solid var(--k);border-radius:0;background:#fff}
+.v-neo .dep::before{top:calc(var(--lw)*-1);left:calc(var(--lw)*-1);width:calc(100% + var(--lw)*2);height:10px}
+@media (max-width:859px){.v-neo .hero-c{margin-top:0}}
